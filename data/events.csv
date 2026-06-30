@@ -1,0 +1,37 @@
+event_name,city_label,country,latitude,longitude,event_date,timezone,start_local,end_local,region,official_warning_url,manual_note
+San Francisco,San Francisco,United States,37.809326,-122.409981,2026-07-12,America/Los_Angeles,10:00,19:00,North America,,Approx venue/weather point
+Dallas-Fort Worth,Dallas-Fort Worth,United States,33.073333,-96.863889,2026-07-12,America/Chicago,10:00,19:00,North America,,Approx venue/weather point
+New York City,New York City,United States,40.655031,-74.016331,2026-07-11,America/New_York,10:00,19:00,North America,,Approx venue/weather point
+New York City,New York City,United States,40.655031,-74.016331,2026-07-12,America/New_York,10:00,19:00,North America,,Approx venue/weather point
+Atlanta,Atlanta,United States,33.890700,-84.467700,2026-07-11,America/New_York,10:00,19:00,North America,,Approx venue/weather point
+Vancouver,Vancouver,Canada,49.273250,-123.103767,2026-07-11,America/Vancouver,10:00,19:00,North America,,Approx venue/weather point
+Hamburg,Hamburg,Germany,53.551500,10.000700,2026-07-11,Europe/Berlin,10:00,19:00,Europe,,Approx venue/weather point
+Barcelona,Barcelona,Spain,41.376339,2.149026,2026-07-11,Europe/Madrid,10:00,19:00,Europe,,Approx venue/weather point
+Bordeaux,Bordeaux,France,44.830500,-0.572600,2026-07-11,Europe/Paris,10:00,19:00,Europe,,Approx venue/weather point
+Warsaw,Warsaw,Poland,52.253833,20.983664,2026-07-11,Europe/Warsaw,10:00,19:00,Europe,,Approx venue/weather point
+Edinburgh,Edinburgh,United Kingdom,55.950400,-3.202000,2026-07-12,Europe/London,10:00,19:00,Europe,,Approx venue/weather point
+Antwerp,Antwerp,Belgium,51.225800,4.421000,2026-07-12,Europe/Brussels,10:00,19:00,Europe,,Approx venue/weather point
+São Paulo,São Paulo,Brazil,-23.588300,-46.657600,2026-07-12,America/Sao_Paulo,10:00,19:00,Latin America,,Approx venue/weather point
+Santiago,Santiago,Chile,-33.402500,-70.568400,2026-07-12,America/Santiago,10:00,19:00,Latin America,,Approx venue/weather point
+Puebla,Puebla,Mexico,19.038900,-98.199200,2026-07-12,America/Mexico_City,10:00,19:00,Latin America,,Approx venue/weather point
+Lima,Lima,Peru,-12.143700,-77.022000,2026-07-12,America/Lima,10:00,19:00,Latin America,,Approx venue/weather point
+Seoul,Seoul,South Korea,37.509300,126.994300,2026-07-11,Asia/Seoul,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Seoul,Seoul,South Korea,37.509300,126.994300,2026-07-12,Asia/Seoul,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Taipei,Taipei,Taiwan,25.054500,121.520800,2026-07-11,Asia/Taipei,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Taipei,Taipei,Taiwan,25.054500,121.520800,2026-07-12,Asia/Taipei,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Tokyo,Tokyo,Japan,35.676000,139.715800,2026-07-11,Asia/Tokyo,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Sendai Miyagi,Sendai Miyagi,Japan,38.260700,140.859300,2026-07-12,Asia/Tokyo,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Jakarta,Jakarta,Indonesia,-6.199200,106.822800,2026-07-11,Asia/Jakarta,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Jakarta,Jakarta,Indonesia,-6.199200,106.822800,2026-07-12,Asia/Jakarta,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Kuala Lumpur,Kuala Lumpur,Malaysia,3.155600,101.714000,2026-07-11,Asia/Kuala_Lumpur,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Kuala Lumpur,Kuala Lumpur,Malaysia,3.155600,101.714000,2026-07-12,Asia/Kuala_Lumpur,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Bengaluru,Bengaluru,India,12.978600,77.580200,2026-07-11,Asia/Kolkata,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Bengaluru,Bengaluru,India,12.978600,77.580200,2026-07-12,Asia/Kolkata,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+New Delhi,New Delhi,India,28.591000,77.257000,2026-07-11,Asia/Kolkata,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+New Delhi,New Delhi,India,28.591000,77.257000,2026-07-12,Asia/Kolkata,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Mumbai,Mumbai,India,19.070300,72.822700,2026-07-11,Asia/Kolkata,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Mumbai,Mumbai,India,19.070300,72.822700,2026-07-12,Asia/Kolkata,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Bangkok,Bangkok,Thailand,13.733600,100.529500,2026-07-11,Asia/Bangkok,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Bangkok,Bangkok,Thailand,13.733600,100.529500,2026-07-12,Asia/Bangkok,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Melbourne,Melbourne,Australia,-37.821400,144.961400,2026-07-11,Australia/Melbourne,10:00,19:00,Asia-Pacific,,Approx venue/weather point
+Melbourne,Melbourne,Australia,-37.821400,144.961400,2026-07-12,Australia/Melbourne,10:00,19:00,Asia-Pacific,,Approx venue/weather point

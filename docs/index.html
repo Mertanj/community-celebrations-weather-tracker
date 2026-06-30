@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Celebrations Weather Tracker v1.</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="./static/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Global event weather monitoring</p>
+          <h1>Community Celebrations Weather Tracker v1.</h1>
+          <p class="header-copy">
+            36 event instances across 26 cities. Forecasts are scored in each event’s local timezone for the 10:00-19:00 operating window.
+          </p>
+        </div>
+        <div class="header-actions">
+          <div class="unit-toggle" role="group" aria-label="Temperature unit toggle">
+            <button data-unit="c" class="unit-button active">°C</button>
+            <button data-unit="f" class="unit-button">°F</button>
+          </div>
+          <button id="refresh-button" class="refresh-button">Refresh data</button>
+        </div>
+      </header>
+
+      <section class="status-bar">
+        <span id="last-updated">Loading latest forecast…</span>
+        <span class="status-note">Forecast logic always uses the event city’s local time, not the viewer’s device time.</span>
+      </section>
+
+      <section class="summary-grid" id="summary-grid"></section>
+
+      <section class="panel key-alerts">
+        <div class="panel-header">
+          <h2>What Changed</h2>
+          <p>Biggest movements since the previous refresh.</p>
+        </div>
+        <div id="changes-list" class="changes-list"></div>
+      </section>
+
+      <section class="panel filters-panel">
+        <div class="panel-header">
+          <div>
+            <h2>Event Table</h2>
+            <p>Use filters to focus the conversation before you expand a city.</p>
+          </div>
+          <div class="view-toggle">
+            <button id="table-view-button" class="secondary-button active">Table View</button>
+            <button id="map-view-button" class="secondary-button">Map View</button>
+          </div>
+        </div>
+        <div class="filters">
+          <label>
+            <span>Date</span>
+            <select id="date-filter">
+              <option value="all">All dates</option>
+            </select>
+          </label>
+          <label>
+            <span>Region</span>
+            <select id="region-filter">
+              <option value="all">All regions</option>
+            </select>
+          </label>
+          <label>
+            <span>Risk</span>
+            <select id="risk-filter">
+              <option value="all">All risks</option>
+              <option value="red">Red</option>
+              <option value="orange">Orange</option>
+              <option value="yellow">Yellow</option>
+              <option value="green">Green</option>
+            </select>
+          </label>
+          <label class="search-filter">
+            <span>Search</span>
+            <input id="search-filter" type="search" placeholder="City or country" />
+          </label>
+        </div>
+        <div id="table-panel" class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>City</th>
+                <th>Date</th>
+                <th>Event Hours</th>
+                <th>Overall Risk</th>
+                <th>Official Warning</th>
+                <th>Heat</th>
+                <th>Rain / Storm</th>
+                <th>10-Day Strip</th>
+                <th>Last Change</th>
+              </tr>
+            </thead>
+            <tbody id="events-body"></tbody>
+          </table>
+        </div>
+        <div id="map-panel" hidden>
+          <div class="map-copy">
+            <p>Map view shows the city location and the current event-day risk outlook at a glance.</p>
+          </div>
+          <div id="map"></div>
+          <div id="map-empty" class="empty-state" hidden>No matching cities for the current filters.</div>
+        </div>
+      </section>
+    </div>
+
+    <aside class="drawer hidden" id="detail-drawer" aria-hidden="true">
+      <div class="drawer-backdrop" id="drawer-backdrop"></div>
+      <div class="drawer-panel">
+        <button class="drawer-close" id="drawer-close" aria-label="Close detail view">×</button>
+        <div id="drawer-content"></div>
+      </div>
+    </aside>
+
+    <template id="change-item-template">
+      <div class="change-item">
+        <strong class="change-city"></strong>
+        <span class="change-text"></span>
+      </div>
+    </template>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="./static/app.js" defer></script>
+  </body>
+</html>
